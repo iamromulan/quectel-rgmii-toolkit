@@ -330,7 +330,7 @@ Description:  Sets up a tty from SMD11
 
 
 Package: tailscale-tiny
-Version: 1.104.7
+Version: 1.106.3
 Depends: ca-bundle, kmod-tun
 Conflicts: tailscale, tailscaled
 Source: feeds/packages/net/tailscale
@@ -339,10 +339,10 @@ License: BSD-3-Clause
 Section: net
 Maintainer: Cameron Thompson <iamromulan@github>
 Architecture: aarch64_cortex-a53
-MD5Sum: ca8f5a9664c8f06020090c5d8e8d498a
-SHA256sum: 8b513f2395c60e104063d115468645cab2cf2ef83afe1248f6e84e66cf3ebd70
-Size: 7687602
-Filename: tailscale-tiny_1.104.7_aarch64_cortex-a53.ipk
+MD5Sum: d262ab5aa53fd43ed9d74e0338d7b97c
+SHA256sum: d5c9fb0647e6b45571fbd4b8714381d00cd31ab30c346932dee975c6e3f53637
+Size: 7760642
+Filename: tailscale-tiny_1.106.3_aarch64_cortex-a53.ipk
 Description: Zero config VPN. Stripped combined binary from tiny-tailscale with 25 features kept. Static, no libc dependency.
 
 
