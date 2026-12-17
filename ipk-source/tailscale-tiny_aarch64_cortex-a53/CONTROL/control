@@ -1,5 +1,5 @@
 Package: tailscale-tiny
-Version: 1.106.6
+Version: 1.106.7
 Depends: ca-bundle, kmod-tun
 Conflicts: tailscale, tailscaled
 Source: feeds/packages/net/tailscale
